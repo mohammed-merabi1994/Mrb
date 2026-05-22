@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>💪 FitPro AI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}:root{--bg-primary:#0f172a;--bg-secondary:#1e293b;--text-primary:#fff}body{font-family:Cairo,sans-serif;background:var(--bg-primary);color:var(--text-primary);min-height:100vh;overflow-x:hidden}.app-header{background:rgba(15,23,42,.98);border-bottom:1px solid rgba(59,130,246,.2);padding:16px 20px;position:sticky;top:0;z-index:100;backdrop-filter:blur(20px)}.header-content{display:flex;justify-content:space-between;align-items:center;max-width:800px;margin:0 auto}.app-title{font-size:20px;font-weight:900;background:linear-gradient(135deg,#60a5fa,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent}.header-right{display:flex;gap:10px}.ai-toggle,.theme-toggle{width:36px;height:36px;border-radius:50%;border:none;background:rgba(59,130,246,.1);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:18px}.ai-toggle{background:linear-gradient(135deg,#a855f7,#8b5cf6);animation:pulse 2s infinite}@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(168,85,247,.7)}50%{box-shadow:0 0 0 10px rgba(168,85,247,0)}}.main-content{padding:20px 16px 100px;max-width:800px;margin:0 auto}.gradient-card{background:linear-gradient(135deg,#1e3a8a,#3b82f6,#60a5fa);border-radius:24px;padding:24px 20px;margin-bottom:20px;box-shadow:0 12px 40px rgba(59,130,246,.3)}.stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:20px}.stat-box{background:rgba(255,255,255,.15);backdrop-filter:blur(10px);border-radius:14px;padding:14px 8px;text-align:center;border:1px solid rgba(255,255,255,.2)}.stat-value{font-size:22px;font-weight:900;color:#fff}.stat-label{font-size:10px;color:rgba(255,255,255,.7);margin-top:4px}.card{background:linear-gradient(135deg,var(--bg-secondary),#1e3a5a);border-radius:20px;padding:20px;margin-bottom:16px;border:1px solid rgba(59,130,246,.1);box-shadow:0 8px 32px rgba(0,0,0,.3)}.btn{padding:12px 24px;border-radius:12px;border:none;cursor:pointer;font-family:inherit;font-weight:700;font-size:14px;width:100%}.btn-primary{background:linear-gradient(135deg,#3b82f6,#2563eb);color:#fff}.hiit-section{background:linear-gradient(135deg,#dc2626,#ef4444);border-radius:24px;padding:24px 20px;margin-bottom:20px}.ai-chat-container{position:fixed;bottom:90px;left:50%;transform:translateX(-50%);width:calc(100% - 40px);max-width:500px;height:70vh;background:linear-gradient(135deg,var(--bg-secondary),#1e3a5a);border-radius:24px;box-shadow:0 20px 60px rgba(0,0,0,.5);border:1px solid rgba(168,85,247,.3);z-index:999;display:flex;flex-direction:column;overflow:hidden;transition:all .3s}.ai-chat-container.hidden{opacity:0;pointer-events:none;transform:translateX(-50%) translateY(20px)}.ai-chat-header{background:linear-gradient(135deg,#a855f7,#8b5cf6);padding:16px 20px;display:flex;justify-content:space-between;align-items:center}.ai-chat-title{font-size:18px;font-weight:900;color:#fff;display:flex;align-items:center;gap:8px}.close-ai{width:32px;height:32px;border-radius:50%;border:none;background:rgba(255,255,255,.2);color:#fff;cursor:pointer;font-size:18px}.ai-chat-messages{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:12px}.ai-message{display:flex;gap:10px}.ai-message.user{flex-direction:row-reverse}.ai-avatar{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}.ai-message.ai .ai-avatar{background:linear-gradient(135deg,#a855f7,#8b5cf6)}.ai-message.user .ai-avatar{background:linear-gradient(135deg,#3b82f6,#2563eb)}.ai-message-content{max-width:75%;padding:12px 16px;border-radius:16px;line-height:1.6;font-size:14px}.ai-message.ai .ai-message-content{background:rgba(168,85,247,.15);border:1px solid rgba(168,85,247,.3)}.ai-message.user .ai-message-content{background:rgba(59,130,246,.15);border:1px solid rgba(59,130,246,.3)}.ai-quick-actions{display:flex;gap:8px;padding:0 20px 12px;overflow-x:auto}.quick-action-btn{background:rgba(168,85,247,.1);border:1px solid rgba(168,85,247,.3);border-radius:20px;padding:8px 16px;font-size:12px;font-weight:600;color:#fff;cursor:pointer;white-space:nowrap;font-family:inherit}.ai-chat-input-container{padding:16px 20px;border-top:1px solid rgba(255,255,255,.1);background:rgba(0,0,0,.2)}.ai-chat-input-wrapper{display:flex;gap:10px}.ai-chat-input{flex:1;background:rgba(255,255,255,.05);border:1px solid rgba(168,85,247,.3);border-radius:20px;padding:12px 16px;color:#fff;font-size:14px;font-family:inherit}.ai-send-btn{width:44px;height:44px;border-radius:50%;border:none;background:linear-gradient(135deg,#a855f7,#8b5cf6);color:#fff;cursor:pointer;font-size:20px}.bottom-nav{position:fixed;bottom:0;left:0;right:0;background:rgba(15,23,42,.98);border-top:1px solid rgba(59,130,246,.2);padding:10px 0 12px;backdrop-filter:blur(20px);z-index:100}.nav-container{display:flex;justify-content:space-around;max-width:800px;margin:0 auto;padding:0 10px}.nav-btn{display:flex;flex-direction:column;align-items:center;gap:4px;background:0 0;border:none;cursor:pointer;padding:6px 12px}.nav-icon{font-size:22px}.nav-label{font-size:10px;font-weight:700;color:rgba(255,255,255,.5)}.notification{position:fixed;top:80px;right:20px;background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff;padding:16px 20px;border-radius:16px;z-index:1001;font-weight:700}.hidden{display:none!important}
+    </style>
+</head>
+<body>
+    <div class="app-header">
+        <div class="header-content">
+            <div class="app-title">💪 FitPro AI</div>
+            <div class="header-right">
+                <button class="ai-toggle" onclick="toggleAI()">🤖</button>
+                <button class="theme-toggle" onclick="toggleTheme()"><span id="icon">🌙</span></button>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="gradient-card">
+            <div style="font-size:22px;font-weight:900;margin-bottom:18px;color:#fff">مرحباً بك في FitPro AI 🤖💪</div>
+            <div style="font-size:14px;color:rgba(255,255,255,.9);line-height:1.8">مساعدك الذكي للياقة البدنية</div>
+            <div class="stats-grid">
+                <div class="stat-box"><div class="stat-value">78<span style="font-size:14px">كغ</span></div><div class="stat-label">الوزن</div></div>
+                <div class="stat-box"><div class="stat-value">172<span style="font-size:14px">سم</span></div><div class="stat-label">الطول</div></div>
+                <div class="stat-box"><div class="stat-value">6</div><div class="stat-label">أيام/أسبوع</div></div>
+                <div class="stat-box"><div class="stat-value">26.4</div><div class="stat-label">BMI</div></div>
+            </div>
+        </div>
+
+        <div class="card" style="background:linear-gradient(135deg,#a855f7,#8b5cf6)">
+            <div style="font-size:18px;font-weight:800;margin-bottom:12px;color:#fff">🤖 المساعد الذكي</div>
+            <div style="font-size:14px;color:rgba(255,255,255,.9);margin-bottom:16px">اسأل عن: تمارين • تغذية • مكملات</div>
+            <button class="btn" style="background:rgba(255,255,255,.2);color:#fff" onclick="toggleAI()">💬 ابدأ المحادثة</button>
+        </div>
+
+        <div class="hiit-section">
+            <div style="font-size:24px;font-weight:900;color:#fff;margin-bottom:16px">🔥 HIIT Cardio</div>
+            <div style="color:rgba(255,255,255,.95);font-size:14px;margin-bottom:20px">Tabata: 20s عمل / 10s راحة<br>8 جولات = 150 سعرة</div>
+            <button class="btn" style="background:rgba(255,255,255,.25);color:#fff" onclick="showMsg('🔥 قريباً!')">🔥 ابدأ Tabata</button>
+        </div>
+    </div>
+
+    <div class="ai-chat-container hidden" id="chat">
+        <div class="ai-chat-header">
+            <div class="ai-chat-title"><span>🤖</span><span>مساعدك الذكي</span></div>
+            <button class="close-ai" onclick="toggleAI()">✕</button>
+        </div>
+        <div class="ai-chat-messages" id="msgs">
+            <div class="ai-message ai">
+                <div class="ai-avatar">🤖</div>
+                <div class="ai-message-content">مرحباً! كيف أساعدك؟ 💪</div>
+            </div>
+        </div>
+        <div class="ai-quick-actions">
+            <button class="quick-action-btn" onclick="ask('تمارين الصدر')">تمارين الصدر</button>
+            <button class="quick-action-btn" onclick="ask('حساب البروتين')">البروتين</button>
+            <button class="quick-action-btn" onclick="ask('تحفيز')">تحفيز</button>
+        </div>
+        <div class="ai-chat-input-container">
+            <div class="ai-chat-input-wrapper">
+                <input type="text" class="ai-chat-input" id="input" placeholder="اسأل..." onkeypress="if(event.key==='Enter')send()">
+                <button class="ai-send-btn" onclick="send()">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="bottom-nav">
+        <div class="nav-container">
+            <button class="nav-btn"><div class="nav-icon">🏠</div><div class="nav-label">الرئيسية</div></button>
+            <button class="nav-btn"><div class="nav-icon">🏋️</div><div class="nav-label">التمارين</div></button>
+            <button class="nav-btn"><div class="nav-icon">🥗</div><div class="nav-label">التغذية</div></button>
+            <button class="nav-btn"><div class="nav-icon">📋</div><div class="nav-label">البرامج</div></button>
+        </div>
+    </div>
+
+    <script>
+        const kb={'صدر':'تمارين الصدر:\n\n1. بنش برس (4×8-10)\n2. بنش مائل (3×10-12)\n3. فلاي دمبل (3×12-15)\n\n💡 ابدأ بالمركبة','بروتين':'احتياج البروتين:\n\nوزنك × 2 غرام\n78 × 2 = 156غ يومياً\n\nوزع على 5-6 وجبات','تحفيز':'لا تتوقف عندما تتعب!\n\nتوقف عندما تنتهي 💪\n\nأنت أقوى مما تظن'};
+        function toggleAI(){document.getElementById('chat').classList.toggle('hidden')}
+        function toggleTheme(){document.body.style.filter=document.body.style.filter?'':'invert(1)';document.getElementById('icon').textContent=document.body.style.filter?'☀️':'🌙'}
+        function showMsg(m){const d=document.createElement('div');d.className='notification';d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),3e3)}
+        function addMsg(t,u){const d=document.createElement('div');d.className=`ai-message ${u?'user':'ai'}`;d.innerHTML=`<div class="ai-avatar">${u?'👤':'🤖'}</div><div class="ai-message-content">${t.replace(/\n/g,'<br>')}</div>`;document.getElementById('msgs').appendChild(d);d.scrollIntoView({behavior:'smooth'})}
+        function getRes(m){for(let k in kb)if(m.includes(k))return kb[k];return 'أساعدك في:\n• التمارين\n• التغذية\n• التحفيز'}
+        function send(){const i=document.getElementById('input'),m=i.value.trim();if(!m)return;addMsg(m,1);i.value='';setTimeout(()=>addMsg(getRes(m.toLowerCase()),0),1e3)}
+        function ask(m){document.getElementById('input').value=m;send()}
+        setTimeout(()=>showMsg('مرحباً! 🤖'),1e3)
+    </script>
+</body>
+</html>
